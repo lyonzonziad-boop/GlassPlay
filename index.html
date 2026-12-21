@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlassPlay — Modern Retro Game Frontend for Windows</title>
+  <meta name="description" content="GlassPlay is a modern Windows frontend for retro games. Automatic detection, cover art, emulator download and smart graphics configuration." />
+  <meta name="theme-color" content="#0a0a0f" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- INTRO SPLASH -->
+  <div id="intro" class="intro">
+    <div class="intro-content">
+      <img src="logo.png" alt="GlassPlay" class="intro-logo" />
+      <div class="intro-bar">
+        <div class="intro-bar-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN SITE -->
+  <div id="site" class="site hidden">
+    <!-- NAV -->
+    <header class="nav">
+      <div class="container nav-inner">
+        <a href="#" class="nav-brand">
+          <img src="logo.png" alt="GlassPlay" class="nav-logo" />
+        </a>
+        <nav class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#systems">Systems</a>
+          <a href="#download">Download</a>
+          <a href="#support">Support</a>
+        </nav>
+        <a href="#download" class="btn btn-sm">Get GlassPlay</a>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="container hero-inner">
+        <div class="credits-bar">
+          <span class="credits-label">100% Handmade by</span>
+          <span class="credits-name">Z!AD</span>
+          <span class="credits-sep">·</span>
+          <span class="credits-item">Code</span>
+          <span class="credits-sep">·</span>
+          <span class="credits-item">Design</span>
+          <span class="credits-sep">·</span>
+          <span class="credits-item">UI / UX</span>
+          <span class="credits-sep">·</span>
+          <span class="credits-item">Logo</span>
+          <span class="credits-sep">·</span>
+          <span class="credits-item">Website</span>
+        </div>
+        <div class="hero-badge">Windows • Open Source</div>
+        <h1 class="hero-title">
+          Your retro games,<br />
+          <span class="gradient-text">beautifully unified</span>
+        </h1>
+        <p class="hero-sub">
+          GlassPlay automatically detects your games, downloads missing emulators,
+          fetches cover art and applies smart graphics presets — all in a modern,
+          controller-friendly interface.
+        </p>
+        <div class="hero-actions">
+          <a href="#download" class="btn btn-primary">Download for Windows</a>
+          <a href="https://github.com" class="btn btn-ghost" id="github-link">View on GitHub</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">12+</span>
+            <span class="stat-label">Systems</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">Auto</span>
+            <span class="stat-label">Emulator Setup</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">6</span>
+            <span class="stat-label">Languages</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- FEATURES -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Everything you need</h2>
+          <p>From detection to launch — GlassPlay handles the boring parts so you can just play.</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">🔍</div>
+            <h3>Smart Detection</h3>
+            <p>Scans all your drives. Recognizes games by folder name and even by file content signature.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">⬇️</div>
+            <h3>Auto Emulators</h3>
+            <p>Missing emulators are downloaded from official GitHub releases, extracted and configured automatically.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🖼️</div>
+            <h3>Cover Art</h3>
+            <p>Fetches covers from libretro. Local <code>cover.jpg</code> or <code>folder.png</code> always take priority.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🎮</div>
+            <h3>Controller First</h3>
+            <p>Full XInput support for up to 4 players. Navigate the entire interface with a gamepad.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>Smart Graphics</h3>
+            <p>Analyzes your CPU, RAM and GPU, then applies the best internal resolution presets for each emulator.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🌐</div>
+            <h3>Multilingual</h3>
+            <p>English, French, Spanish, German, Italian and Portuguese. Uses your Windows language on first launch.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SYSTEMS -->
+    <section id="systems" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Supported systems</h2>
+          <p>One frontend for your entire retro library.</p>
+        </div>
+        <div class="systems-grid">
+          <div class="system-card"><span class="sys-name">PlayStation</span><span class="sys-emu">DuckStation</span></div>
+          <div class="system-card"><span class="sys-name">PlayStation 2</span><span class="sys-emu">PCSX2</span></div>
+          <div class="system-card"><span class="sys-name">PlayStation 3</span><span class="sys-emu">RPCS3</span></div>
+          <div class="system-card"><span class="sys-name">Xbox</span><span class="sys-emu">xemu</span></div>
+          <div class="system-card"><span class="sys-name">Xbox 360</span><span class="sys-emu">Xenia Canary</span></div>
+          <div class="system-card"><span class="sys-name">Nintendo DS</span><span class="sys-emu">melonDS</span></div>
+          <div class="system-card"><span class="sys-name">Nintendo 3DS</span><span class="sys-emu">Azahar</span></div>
+          <div class="system-card"><span class="sys-name">Wii / GameCube</span><span class="sys-emu">Dolphin</span></div>
+          <div class="system-card"><span class="sys-name">Wii U</span><span class="sys-emu">Cemu</span></div>
+          <div class="system-card"><span class="sys-name">PSP</span><span class="sys-emu">PPSSPP</span></div>
+          <div class="system-card"><span class="sys-name">Nintendo Switch</span><span class="sys-emu">Eden</span></div>
+          <div class="system-card"><span class="sys-name">Master System / MD</span><span class="sys-emu">ares</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>How it works</h2>
+          <p>Three simple steps to get started.</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <h3>Launch</h3>
+            <p>Double-click <code>Lancer GlassPlay.bat</code>. Python dependencies install automatically if needed.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <h3>Scan & Setup</h3>
+            <p>GlassPlay detects your games and downloads any missing emulators with a progress window.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <h3>Play</h3>
+            <p>Browse your library with covers, set favorites, and launch games with one click or button press.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOWNLOAD -->
+    <section id="download" class="section section-alt">
+      <div class="container download-inner">
+        <div class="download-card">
+          <img src="logo.png" alt="GlassPlay" class="download-logo" />
+          <h2>Get GlassPlay</h2>
+          <p>Windows 10 / 11 • Python 3.10+ (or use the built .exe)</p>
+          <div class="download-actions">
+            <a href="#" class="btn btn-primary btn-lg" id="download-btn">Download Latest Release</a>
+            <a href="https://github.com" class="btn btn-ghost" id="source-btn">Source Code</a>
+          </div>
+          <p class="download-note">
+            Place your game dumps in folders named <code>ps2</code>, <code>wii</code>, <code>xbox 360</code>, etc.<br />
+            BIOS and keys are never downloaded.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUPPORT / PAYPAL -->
+    <section id="support" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Support the project</h2>
+          <p>GlassPlay is 100% handmade — every line of code, every design choice, every pixel.</p>
+        </div>
+        <div class="support-card">
+          <div class="support-content">
+            <h3>Built entirely by hand by <span class="gradient-text">Z!AD</span></h3>
+            <p class="support-desc">
+              Code · Design · UI / UX · Logo · Website — no templates, no AI-generated apps, no copy-paste.
+              If you enjoy GlassPlay, a tip helps keep the project alive and updated.
+            </p>
+            <a href="https://www.paypal.com/paypalme/NatanBoncompain543" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">
+              Support via PayPal
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="logo.png" alt="GlassPlay" class="footer-logo" />
+          <span>GlassPlay</span>
+        </div>
+        <p class="footer-credits">
+          <strong>100% handmade</strong> by <strong>Z!AD</strong> — Code, Design, UI/UX, Logo &amp; Website
+        </p>
+        <p class="footer-copy">Made for retro gamers. Not affiliated with any console manufacturer.</p>
+        <a href="https://www.paypal.com/paypalme/NatanBoncompain543" class="footer-paypal" target="_blank" rel="noopener noreferrer">Support on PayPal</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,58 +1,50 @@
-# GlassPlay
-# GlassPlay
+# GlassPlay Website
 
-**Modern Windows frontend / launcher for retro games**
+Static landing page for **GlassPlay** — ready for Vercel.
 
-GlassPlay automatically detects your games across all drives, downloads and configures missing emulators, fetches cover art, and provides a clean controller-friendly interface with intelligent graphics presets.
+## Structure
 
-## Supported Systems
+```
+glassplay-website/
+├── index.html      # Main page
+├── styles.css      # Styles
+├── script.js       # Intro animation + interactions
+├── logo.png        # Your logo
+├── vercel.json     # Vercel config
+└── README.md
+```
 
-| System                    | Emulator       |
-|---------------------------|----------------|
-| PlayStation               | DuckStation    |
-| PlayStation 2             | PCSX2          |
-| PlayStation 3             | RPCS3          |
-| Xbox                      | xemu           |
-| Xbox 360                  | Xenia Canary   |
-| Nintendo DS               | melonDS        |
-| Nintendo 3DS              | Azahar         |
-| Wii / GameCube            | Dolphin        |
-| Wii U                     | Cemu           |
-| PSP                       | PPSSPP         |
-| Nintendo Switch           | Eden           |
-| Master System / Mega Drive| ares           |
+## Deploy on Vercel
 
-## Features
+### Option 1 — Drag & drop
+1. Go to [vercel.com/new](https://vercel.com/new)
+2. Drag the entire `glassplay-website` folder
 
-- Multi-drive automatic game detection (folder name + content signature)
-- Automatic download and setup of missing emulators
-- Cover art from libretro + priority for local images
-- “Box coming out” hover effect
-- Favorites, play history, playtime, Resume button
-- Full keyboard + XInput controller support (up to 4 players)
-- Hardware analysis → smart graphics presets (Auto / Performance / Balanced / Quality / Ultra)
-- Borderless Windows window
-- Multilingual: English, French, Spanish, German, Italian, Portuguese
+### Option 2 — CLI
+```bash
+cd glassplay-website
+npx vercel
+```
 
-## Quick Start
+### Option 3 — GitHub
+1. Push this folder to a GitHub repository
+2. Import the repo on Vercel
+3. Framework Preset: **Other**
+4. Deploy
 
-1. Double-click `Lancer GlassPlay.bat`  
-   (Python 3.10+ required — dependencies install automatically)
+## Customize
 
-2. To build a standalone executable:  
-   Double-click `Construire EXE.bat` → `dist\GlassPlay\GlassPlay.exe`
+In `script.js`, replace the placeholder URLs:
 
-## Project Structure
+```js
+const githubUrl = "https://github.com/YOUR_USERNAME/GlassPlay";
+const releaseUrl = "https://github.com/YOUR_USERNAME/GlassPlay/releases/latest";
+```
 
-- `main.py` — User interface (PySide6)
-- `core.py` — Core logic (scanning, emulators, covers, graphics)
-- `widgets.py` — Custom UI components
-- `lang.py` — Translations
+## Local preview
 
-## Important Notes
+Open `index.html` in a browser, or:
 
-- BIOS, firmwares and keys are **never** downloaded (especially for Switch and 3DS).
-- Place your dumps in folders named `ps2`, `wii`, `xbox 360`, etc.
-- User data is stored in `%APPDATA%\GlassPlay`.
-
-
+```bash
+npx serve .
+```
