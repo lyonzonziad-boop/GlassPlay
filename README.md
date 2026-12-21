@@ -54,6 +54,3 @@ GlassPlay automatically detects your games across all drives, downloads and conf
 - Place your dumps in folders named `ps2`, `wii`, `xbox 360`, etc.
 - User data is stored in `%APPDATA%\GlassPlay`.
 
-## License
-
-To be defined.
