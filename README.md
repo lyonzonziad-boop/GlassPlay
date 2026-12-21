@@ -38,8 +38,6 @@ GlassPlay automatically detects your games across all drives, downloads and conf
 1. Double-click `Lancer GlassPlay.bat`  
    (Python 3.10+ required — dependencies install automatically)
 
-2. To build a standalone executable:  
-   Double-click `Construire EXE.bat` → `dist\GlassPlay\GlassPlay.exe`
 
 ## Project Structure
 
